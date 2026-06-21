@@ -46,13 +46,21 @@ Basic Dependency Injection
 The app uses a simple MVVM-style architecture to separate UI, state management, and data access responsibilities.
 
 `MainActivity` starts the app and provides dependencies to the UI.
+
 `AppContainer` creates and stores app-level dependencies.
+
 `QuoteApiService` defines the Retrofit API request.
+
 `QuoteRepository` handles access to quote data from the network API.
+
 `MeditationViewModel` stores and updates the UI state.
+
 `MeditationUiState` represents the data shown on the screen.
+
 `UtilityApp` provides the main app structure and navigation.
+
 `UtilityScreen` displays the main meditation tracker.
+
 `SettingsScreen` displays user settings.
 
 ## Network API
@@ -80,7 +88,7 @@ Material Design 3 components
 ViewModel for UI state management
 Repository pattern
 Retrofit network API
-Basic dependency injection using `AppContainer`
+Basic dependency injection using AppContainer
 GitHub version control
 README documentation
 
