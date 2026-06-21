@@ -22,8 +22,12 @@ class MeditationViewModel(
 
     fun addMeditationMinutes(minutes: Int) {
         _uiState.update { currentState ->
+            val newCompletedMinutes = currentState.completedMinutes + minutes
+            val newGoalMinutes = newCompletedMinutes.coerceAtLeast(currentState.goalMinutes)
+
             currentState.copy(
-                completedMinutes = currentState.completedMinutes + minutes
+                completedMinutes = newCompletedMinutes,
+                goalMinutes = newGoalMinutes
             )
         }
     }
